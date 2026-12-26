@@ -33,7 +33,12 @@ class CalendarAPI extends API
         if ($displayName == 'default.calendar' || $displayName == null) {
             $this->folderId = $this->getDistinguishedFolderId('calendar');
         } else {
-            $this->folderId = $this->getFolderByDisplayName($displayName, 'calendar')->getFolderId();
+            //$this->folderId = $this->getFolderByDisplayName($displayName, 'calendar')->getFolderId();
+            $folder_display_name = $this->getFolderByDisplayName($displayName, 'calendar');
+            if (!empty($folder_display_name)) {
+                $this->folderId = $folder_display_name->getFolderId();
+            }
+
         }
 
         return $this;

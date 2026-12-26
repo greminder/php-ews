@@ -185,11 +185,12 @@ class NTLMSoapClient extends SoapClient
      * @param string $location the url to request
      * @param string $action the soap action.
      * @param integer $version the soap version
-     * @param integer $one_way
+     * @param bool $one_way
+     * @param string|null $uriParserClass passed by PHP 8.5+, unused
      * @return string the xml soap response.
      */
     #[\ReturnTypeWillChange]
-    public function __doRequest($request, $location, $action, $version, $one_way = 0)
+    public function __doRequest($request, $location, $action, $version, $one_way = false, $uriParserClass = null)
     {
         $postOptions = array(
             'body' => $request,
