@@ -18,8 +18,8 @@ class NotificationHandler
         $this->handler = $handler;
     }
 
-    // @codingStandardsIgnoreLine
-    public function sendNotification(SendNotificationResponseType $message)
+    // phpcs:ignore PSR1.Methods.CamelCapsMethodName.NotCamelCaps
+    public function SendNotification(SendNotificationResponseType $message)
     {
         $message = ExchangeWebServices::drillDownResponseLevels($message);
 
