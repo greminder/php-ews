@@ -105,7 +105,6 @@ class APITest extends BaseTestCase
 
         $ntlmSoapReflection = new \ReflectionClass(API\NTLMSoapClient::class);
         $reflectedProp = $ntlmSoapReflection->getProperty('auth');
-        $reflectedProp->setAccessible(true);
 
         $this->assertEquals(
             $reflectedProp->getValue($expected->getClient()),
@@ -126,7 +125,6 @@ class APITest extends BaseTestCase
 
         $ntlmSoapReflection = new \ReflectionClass(API\NTLMSoapClient::class);
         $reflectedProp = $ntlmSoapReflection->getProperty('auth');
-        $reflectedProp->setAccessible(true);
 
         $this->assertEquals(
             $reflectedProp->getValue($expected->getClient()),
@@ -151,7 +149,6 @@ class APITest extends BaseTestCase
 
         $ntlmSoapReflection = new \ReflectionClass(API\NTLMSoapClient::class);
         $reflectedProp = $ntlmSoapReflection->getProperty('auth');
-        $reflectedProp->setAccessible(true);
 
         $this->assertEquals(
             $reflectedProp->getValue($expected->getClient()),

@@ -38,7 +38,6 @@ class CalendarAPI extends API
             if (!empty($folder_display_name)) {
                 $this->folderId = $folder_display_name->getFolderId();
             }
-
         }
 
         return $this;

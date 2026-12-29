@@ -63,6 +63,6 @@ class GroupedItemsType extends Type implements Countable, ArrayAccess, IteratorA
 
     public function getIterator()
     {
-        return new \ArrayIterator($this->items->getIterator());
+        return $this->items->getIterator();
     }
 }

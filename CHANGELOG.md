@@ -175,7 +175,7 @@
  is a minor BC breaking change, it gets a new new minor version, since this is a pre-1.0 release.
 
 ## 0.5.11 - 2015-11-16
- * Added an `API::getMailbox(string $folderName = null)` function
+ * Added an `API::getMailbox(?string $folderName = null)` function
  * Added a `MailAPI::setFolderId(FolderIdType $folderId)` function
  * Added a `MailAPI::pickMailboxFolder(string $displayName, string|FolderIdType $parentFolder)` function
  * With the above functions you can now get mail items from folders other than the inbox

@@ -119,7 +119,9 @@ class FindItemParentType extends Type implements Countable, ArrayAccess, Iterato
     public function getIterator()
     {
         $arrayAccessName = ($this->items != null ? 'items' : 'groups');
-        return new \ArrayIterator($this->{$arrayAccessName}->getIterator());
+        $collection = $this->{$arrayAccessName};
+
+        return is_array($collection) ? new \ArrayIterator($collection) : $collection->getIterator();
     }
 
     /**

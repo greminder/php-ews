@@ -27,7 +27,6 @@ class NTLMSoapClientTest extends BaseTestCase
     {
         $reflection = new ReflectionClass('\garethp\ews\API\NTLMSoapClient');
         $prop = $reflection->getProperty('validate');
-        $prop->setAccessible(true);
 
         $client = new NTLMSoapClient(
             'location',
