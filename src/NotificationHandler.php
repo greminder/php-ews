@@ -19,7 +19,7 @@ class NotificationHandler
     }
 
     // @codingStandardsIgnoreLine
-    public function SendNotification(SendNotificationResponseType $message)
+    public function sendNotification(SendNotificationResponseType $message)
     {
         $message = ExchangeWebServices::drillDownResponseLevels($message);
 
